@@ -21,13 +21,23 @@ You need your own copy of A Link to the Past, the American (USA) version. Pick i
 
 - Items, dungeon prizes, medallions, enemies and bosses can be shuffled. You choose what.
 - Every seed has a name. Send it to a friend and you both play the same one.
-- MSU music packs, sprites for Link, item trackers.
+- Item trackers can connect: Settings, **Connections**.
 
 How it all works is in **How to.html**, in the folder you unpacked.
 
+### Music (MSU)
+
+Open Zelda HD-2D in the Library and scroll down to **Music (MSU)**. Click **Add a music pack** and choose the folder with the .pcm files. You can add several packs and switch between them. While you play, **F1** takes the next one.
+
+### Sprites for Link
+
+On the same page, under **Sprites**. Get the sprites from alttpr.com with one click, or add your own .zspr file. While you play: **Esc**, then **Sprites**.
+
 ## Consoles
 
-NES, Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Nintendo 64, GameCube, Nintendo DS and Wii U. The bigger the console, the faster your PC has to be, and not every game runs yet. PlayStation is in there too, but it is brand new and hardly tested.
+NES, Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Nintendo 64, GameCube, Nintendo DS and Wii U. The bigger the console, the faster your PC has to be, and not every game runs yet.
+
+PlayStation: **SOON**.
 
 ## Controllers
 
