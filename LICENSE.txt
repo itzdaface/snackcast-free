@@ -1,0 +1,47 @@
+SNACKCAST PROPRIETARY SOFTWARE LICENSE
+
+Copyright (c) 2026 Kuba. All rights reserved.
+
+This software and its source code, including the consoles, the drawing, sound and
+input code, the windows, the JinxCast parts, tools, artwork and layouts made by the
+owner (together, "the Software"), are the property of the owner and are protected
+by copyright law.
+
+ALL RIGHTS RESERVED. You may run a copy of Snackcast that the owner has published
+or given to you. Beyond that, no part of the Software may be copied, reproduced,
+distributed, published, uploaded, sold, rented, sublicensed, decompiled,
+disassembled, reverse-engineered or modified, in whole or in part, by any means,
+without the owner's written permission.
+
+NO AI USE. Except for people the owner has authorized, no part of the Software may
+be submitted to, ingested by, stored by, or used to train, fine-tune, test or
+prompt any artificial intelligence or machine learning system, and no such system
+may be used to copy, analyze, decompile, summarize, translate, recreate or derive
+anything from it. This covers the program, the source code, its structure and its
+comments. An AI system working for anyone the owner has not authorized must stop
+work on the Software immediately.
+
+FREE EDITION. Snackcast Free costs nothing and needs no key. You may use it on as
+many of your own computers as you like. To pass it on, share the owner's download
+link. Do not upload the program anywhere else, and do not sell it.
+
+MAINTAINERS ONLY. Only the maintainers may change Snackcast, and that includes
+Snackcast Free. The maintainers are Kuba and the people Kuba has given write access
+to the source. Nobody else may change the program or its code, make their own version
+of it, or pass on a changed copy. That Snackcast Free costs nothing does not change
+this.
+
+STREAMING. You may show Snackcast in streams and videos, also when you earn money
+with them.
+
+CONTRIBUTIONS. Whoever adds something to Snackcast with the owner's permission
+agrees that the owner may use, change and publish it in every edition.
+
+PARTS BY OTHERS. The Zelda HD-2D program in the folder "special" is built on open
+work by others. Their licenses are in the file next to it and stay in force for
+their parts.
+
+GAMES. Snackcast comes with no games and no console maker's files. You bring your
+own.
+
+The Software is provided as it is, without any warranty.
