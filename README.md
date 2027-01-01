@@ -22,6 +22,7 @@ You need your own copy of A Link to the Past, the American (USA) version. Pick i
 - Items, dungeon prizes, medallions, enemies and bosses can be shuffled. You choose what.
 - Every seed has a name. Send it to a friend and you both play the same one.
 - Randomizers play without text boxes: grab the item and go.
+- The map shows which dungeon has which pendant or crystal.
 - Play with others in an [Archipelago](https://archipelago.gg) room. This is new, so tell us if something goes wrong.
 - Item trackers can connect: Settings, **Connections**.
 - Pick the color of your hearts, and turn the low health beep down or off.
@@ -34,7 +35,7 @@ Open Zelda HD-2D in the Library and scroll down to **Music (MSU)**. Click **Add 
 
 ### Sprites for Link
 
-On the same page, under **Sprites**. Get the sprites from alttpr.com with one click, or add your own .zspr file. While you play: **Esc**, then **Sprites**.
+On the same page, under **Sprites**. Get the sprites from alttpr.com with one click, or add your own .zspr file. While you play: **N** puts on the next one, or press **Esc**, then **Sprites**.
 
 ## Consoles
 
