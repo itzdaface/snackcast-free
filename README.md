@@ -21,7 +21,10 @@ You need your own copy of A Link to the Past, the American (USA) version. Pick i
 
 - Items, dungeon prizes, medallions, enemies and bosses can be shuffled. You choose what.
 - Every seed has a name. Send it to a friend and you both play the same one.
+- Randomizers play without text boxes: grab the item and go.
+- Play with others in an [Archipelago](https://archipelago.gg) room. This is new, so tell us if something goes wrong.
 - Item trackers can connect: Settings, **Connections**.
+- Pick the color of your hearts, and turn the low health beep down or off.
 
 How it all works is in **How to.html**, in the folder you unpacked.
 
@@ -35,7 +38,11 @@ On the same page, under **Sprites**. Get the sprites from alttpr.com with one cl
 
 ## Consoles
 
-NES, Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Nintendo 64, GameCube, Nintendo DS and Wii U. The bigger the console, the faster your PC has to be, and not every game runs yet.
+NES, Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Nintendo 64, GameCube, Nintendo DS, Nintendo 3DS and Wii U. The bigger the console, the faster your PC has to be, and not every game runs yet.
+
+Nintendo 3DS is an early version: some pictures are not right yet and not every game runs.
+
+On DS and 3DS, the buttons of your controller can press the touch screen. Start the game and choose **Touch buttons** in the menu.
 
 PlayStation: **SOON**.
 
@@ -49,7 +56,7 @@ Open an [issue](../../issues) and say which game it was, what you did, and which
 
 ## Updates
 
-Snackcast Free does not update itself. Get the new zip from here and unpack it over the old folder. Your saves and settings are in "Snackcast files" and stay.
+Snackcast Free does not update itself. Get the new zip from here and unpack it over the old folder. Your saves are in "Snackcast files" and stay. Your settings are in your Windows user folder (`%APPDATA%\Snackcast`), so every copy on your PC has the same ones.
 
 ## License
 
