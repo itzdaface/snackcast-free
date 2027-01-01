@@ -23,6 +23,7 @@ You need your own copy of A Link to the Past, the American (USA) version. Pick i
 - Every seed has a name. Send it to a friend and you both play the same one.
 - Randomizers play without text boxes: grab the item and go.
 - The map shows which dungeon has which pendant or crystal.
+- Signs at the pyramid and at Ganon's Tower say how many crystals you need.
 - Play with others in an [Archipelago](https://archipelago.gg) room. This is new, so tell us if something goes wrong.
 - Item trackers can connect: Settings, **Connections**.
 - Pick the color of your hearts, and turn the low health beep down or off.
